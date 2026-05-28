@@ -1,0 +1,4130 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "generated_from": "reports\\sample_alerts_large.jsonl",
+    "generated_at": "2026-05-28T07:04:40.890814+00:00",
+    "min_level": 7,
+    "group_mode": "session",
+    "group_window_minutes": 10,
+    "session_gap_minutes": 10,
+    "note": "Synthetic answer key. Use independent analyst labels for final real-world evaluation."
+  },
+  "incidents": [
+    {
+      "answer_id": "GT-0001",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.5",
+      "destination_ip": "192.168.20.10",
+      "start_time": "2026-05-28T07:04:00+00:00",
+      "end_time": "2026-05-28T07:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-0",
+        "sample-dns-spoof-1",
+        "sample-dns-spoof-2",
+        "sample-dns-spoof-3",
+        "sample-dns-spoof-4",
+        "sample-dns-spoof-5",
+        "sample-dns-spoof-6",
+        "sample-dns-spoof-7"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0002",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.6",
+      "destination_ip": "192.168.20.11",
+      "start_time": "2026-05-28T07:19:00+00:00",
+      "end_time": "2026-05-28T07:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-8",
+        "sample-dns-spoof-9",
+        "sample-dns-spoof-10",
+        "sample-dns-spoof-11",
+        "sample-dns-spoof-12",
+        "sample-dns-spoof-13",
+        "sample-dns-spoof-14",
+        "sample-dns-spoof-15"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0003",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.7",
+      "destination_ip": "192.168.20.12",
+      "start_time": "2026-05-28T07:34:00+00:00",
+      "end_time": "2026-05-28T07:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-16",
+        "sample-dns-spoof-17",
+        "sample-dns-spoof-18",
+        "sample-dns-spoof-19",
+        "sample-dns-spoof-20",
+        "sample-dns-spoof-21",
+        "sample-dns-spoof-22",
+        "sample-dns-spoof-23"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0004",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.8",
+      "destination_ip": "192.168.20.13",
+      "start_time": "2026-05-28T07:49:00+00:00",
+      "end_time": "2026-05-28T07:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-24",
+        "sample-dns-spoof-25",
+        "sample-dns-spoof-26",
+        "sample-dns-spoof-27",
+        "sample-dns-spoof-28",
+        "sample-dns-spoof-29",
+        "sample-dns-spoof-30",
+        "sample-dns-spoof-31"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0005",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.9",
+      "destination_ip": "192.168.20.14",
+      "start_time": "2026-05-28T08:04:00+00:00",
+      "end_time": "2026-05-28T08:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-32",
+        "sample-dns-spoof-33",
+        "sample-dns-spoof-34",
+        "sample-dns-spoof-35",
+        "sample-dns-spoof-36",
+        "sample-dns-spoof-37",
+        "sample-dns-spoof-38",
+        "sample-dns-spoof-39"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0006",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.10",
+      "destination_ip": "192.168.20.15",
+      "start_time": "2026-05-28T08:19:00+00:00",
+      "end_time": "2026-05-28T08:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-40",
+        "sample-dns-spoof-41",
+        "sample-dns-spoof-42",
+        "sample-dns-spoof-43",
+        "sample-dns-spoof-44",
+        "sample-dns-spoof-45",
+        "sample-dns-spoof-46",
+        "sample-dns-spoof-47"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0007",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.11",
+      "destination_ip": "192.168.20.16",
+      "start_time": "2026-05-28T08:34:00+00:00",
+      "end_time": "2026-05-28T08:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-48",
+        "sample-dns-spoof-49",
+        "sample-dns-spoof-50",
+        "sample-dns-spoof-51",
+        "sample-dns-spoof-52",
+        "sample-dns-spoof-53",
+        "sample-dns-spoof-54",
+        "sample-dns-spoof-55"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0008",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.12",
+      "destination_ip": "192.168.20.17",
+      "start_time": "2026-05-28T08:49:00+00:00",
+      "end_time": "2026-05-28T08:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-56",
+        "sample-dns-spoof-57",
+        "sample-dns-spoof-58",
+        "sample-dns-spoof-59",
+        "sample-dns-spoof-60",
+        "sample-dns-spoof-61",
+        "sample-dns-spoof-62",
+        "sample-dns-spoof-63"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0009",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.13",
+      "destination_ip": "192.168.20.18",
+      "start_time": "2026-05-28T09:04:00+00:00",
+      "end_time": "2026-05-28T09:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-64",
+        "sample-dns-spoof-65",
+        "sample-dns-spoof-66",
+        "sample-dns-spoof-67",
+        "sample-dns-spoof-68",
+        "sample-dns-spoof-69",
+        "sample-dns-spoof-70",
+        "sample-dns-spoof-71"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0010",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.14",
+      "destination_ip": "192.168.20.19",
+      "start_time": "2026-05-28T09:19:00+00:00",
+      "end_time": "2026-05-28T09:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-72",
+        "sample-dns-spoof-73",
+        "sample-dns-spoof-74",
+        "sample-dns-spoof-75",
+        "sample-dns-spoof-76",
+        "sample-dns-spoof-77",
+        "sample-dns-spoof-78",
+        "sample-dns-spoof-79"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0011",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.15",
+      "destination_ip": "192.168.20.20",
+      "start_time": "2026-05-28T09:34:00+00:00",
+      "end_time": "2026-05-28T09:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-80",
+        "sample-dns-spoof-81",
+        "sample-dns-spoof-82",
+        "sample-dns-spoof-83",
+        "sample-dns-spoof-84",
+        "sample-dns-spoof-85",
+        "sample-dns-spoof-86",
+        "sample-dns-spoof-87"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0012",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.16",
+      "destination_ip": "192.168.20.21",
+      "start_time": "2026-05-28T09:49:00+00:00",
+      "end_time": "2026-05-28T09:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-88",
+        "sample-dns-spoof-89",
+        "sample-dns-spoof-90",
+        "sample-dns-spoof-91",
+        "sample-dns-spoof-92",
+        "sample-dns-spoof-93",
+        "sample-dns-spoof-94",
+        "sample-dns-spoof-95"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0013",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.17",
+      "destination_ip": "192.168.20.22",
+      "start_time": "2026-05-28T10:04:00+00:00",
+      "end_time": "2026-05-28T10:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-96",
+        "sample-dns-spoof-97",
+        "sample-dns-spoof-98",
+        "sample-dns-spoof-99",
+        "sample-dns-spoof-100",
+        "sample-dns-spoof-101",
+        "sample-dns-spoof-102",
+        "sample-dns-spoof-103"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0014",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.18",
+      "destination_ip": "192.168.20.23",
+      "start_time": "2026-05-28T10:19:00+00:00",
+      "end_time": "2026-05-28T10:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-104",
+        "sample-dns-spoof-105",
+        "sample-dns-spoof-106",
+        "sample-dns-spoof-107",
+        "sample-dns-spoof-108",
+        "sample-dns-spoof-109",
+        "sample-dns-spoof-110",
+        "sample-dns-spoof-111"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0015",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.19",
+      "destination_ip": "192.168.20.24",
+      "start_time": "2026-05-28T10:34:00+00:00",
+      "end_time": "2026-05-28T10:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-112",
+        "sample-dns-spoof-113",
+        "sample-dns-spoof-114",
+        "sample-dns-spoof-115",
+        "sample-dns-spoof-116",
+        "sample-dns-spoof-117",
+        "sample-dns-spoof-118",
+        "sample-dns-spoof-119"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0016",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.20",
+      "destination_ip": "192.168.20.25",
+      "start_time": "2026-05-28T10:49:00+00:00",
+      "end_time": "2026-05-28T10:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-120",
+        "sample-dns-spoof-121",
+        "sample-dns-spoof-122",
+        "sample-dns-spoof-123",
+        "sample-dns-spoof-124",
+        "sample-dns-spoof-125",
+        "sample-dns-spoof-126",
+        "sample-dns-spoof-127"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0017",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.21",
+      "destination_ip": "192.168.20.26",
+      "start_time": "2026-05-28T11:04:00+00:00",
+      "end_time": "2026-05-28T11:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-128",
+        "sample-dns-spoof-129",
+        "sample-dns-spoof-130",
+        "sample-dns-spoof-131",
+        "sample-dns-spoof-132",
+        "sample-dns-spoof-133",
+        "sample-dns-spoof-134",
+        "sample-dns-spoof-135"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0018",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.22",
+      "destination_ip": "192.168.20.27",
+      "start_time": "2026-05-28T11:19:00+00:00",
+      "end_time": "2026-05-28T11:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-136",
+        "sample-dns-spoof-137",
+        "sample-dns-spoof-138",
+        "sample-dns-spoof-139",
+        "sample-dns-spoof-140",
+        "sample-dns-spoof-141",
+        "sample-dns-spoof-142",
+        "sample-dns-spoof-143"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0019",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.23",
+      "destination_ip": "192.168.20.28",
+      "start_time": "2026-05-28T11:34:00+00:00",
+      "end_time": "2026-05-28T11:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-144",
+        "sample-dns-spoof-145",
+        "sample-dns-spoof-146",
+        "sample-dns-spoof-147",
+        "sample-dns-spoof-148",
+        "sample-dns-spoof-149",
+        "sample-dns-spoof-150",
+        "sample-dns-spoof-151"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0020",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.24",
+      "destination_ip": "192.168.20.29",
+      "start_time": "2026-05-28T11:49:00+00:00",
+      "end_time": "2026-05-28T11:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-152",
+        "sample-dns-spoof-153",
+        "sample-dns-spoof-154",
+        "sample-dns-spoof-155",
+        "sample-dns-spoof-156",
+        "sample-dns-spoof-157",
+        "sample-dns-spoof-158",
+        "sample-dns-spoof-159"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0021",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.5",
+      "destination_ip": "192.168.20.10",
+      "start_time": "2026-05-28T12:04:00+00:00",
+      "end_time": "2026-05-28T12:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-160",
+        "sample-dns-spoof-161",
+        "sample-dns-spoof-162",
+        "sample-dns-spoof-163",
+        "sample-dns-spoof-164",
+        "sample-dns-spoof-165",
+        "sample-dns-spoof-166",
+        "sample-dns-spoof-167"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0022",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.6",
+      "destination_ip": "192.168.20.11",
+      "start_time": "2026-05-28T12:19:00+00:00",
+      "end_time": "2026-05-28T12:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-168",
+        "sample-dns-spoof-169",
+        "sample-dns-spoof-170",
+        "sample-dns-spoof-171",
+        "sample-dns-spoof-172",
+        "sample-dns-spoof-173",
+        "sample-dns-spoof-174",
+        "sample-dns-spoof-175"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0023",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.7",
+      "destination_ip": "192.168.20.12",
+      "start_time": "2026-05-28T12:34:00+00:00",
+      "end_time": "2026-05-28T12:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-176",
+        "sample-dns-spoof-177",
+        "sample-dns-spoof-178",
+        "sample-dns-spoof-179",
+        "sample-dns-spoof-180",
+        "sample-dns-spoof-181",
+        "sample-dns-spoof-182",
+        "sample-dns-spoof-183"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0024",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.8",
+      "destination_ip": "192.168.20.13",
+      "start_time": "2026-05-28T12:49:00+00:00",
+      "end_time": "2026-05-28T12:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-184",
+        "sample-dns-spoof-185",
+        "sample-dns-spoof-186",
+        "sample-dns-spoof-187",
+        "sample-dns-spoof-188",
+        "sample-dns-spoof-189",
+        "sample-dns-spoof-190",
+        "sample-dns-spoof-191"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0025",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.9",
+      "destination_ip": "192.168.20.14",
+      "start_time": "2026-05-28T13:04:00+00:00",
+      "end_time": "2026-05-28T13:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-192",
+        "sample-dns-spoof-193",
+        "sample-dns-spoof-194",
+        "sample-dns-spoof-195",
+        "sample-dns-spoof-196",
+        "sample-dns-spoof-197",
+        "sample-dns-spoof-198",
+        "sample-dns-spoof-199"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0026",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.10",
+      "destination_ip": "192.168.20.15",
+      "start_time": "2026-05-28T13:19:00+00:00",
+      "end_time": "2026-05-28T13:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-200",
+        "sample-dns-spoof-201",
+        "sample-dns-spoof-202",
+        "sample-dns-spoof-203",
+        "sample-dns-spoof-204",
+        "sample-dns-spoof-205",
+        "sample-dns-spoof-206",
+        "sample-dns-spoof-207"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0027",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.11",
+      "destination_ip": "192.168.20.16",
+      "start_time": "2026-05-28T13:34:00+00:00",
+      "end_time": "2026-05-28T13:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-208",
+        "sample-dns-spoof-209",
+        "sample-dns-spoof-210",
+        "sample-dns-spoof-211",
+        "sample-dns-spoof-212",
+        "sample-dns-spoof-213",
+        "sample-dns-spoof-214",
+        "sample-dns-spoof-215"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0028",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.12",
+      "destination_ip": "192.168.20.17",
+      "start_time": "2026-05-28T13:49:00+00:00",
+      "end_time": "2026-05-28T13:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-216",
+        "sample-dns-spoof-217",
+        "sample-dns-spoof-218",
+        "sample-dns-spoof-219",
+        "sample-dns-spoof-220",
+        "sample-dns-spoof-221",
+        "sample-dns-spoof-222",
+        "sample-dns-spoof-223"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0029",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.13",
+      "destination_ip": "192.168.20.18",
+      "start_time": "2026-05-28T14:04:00+00:00",
+      "end_time": "2026-05-28T14:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-224",
+        "sample-dns-spoof-225",
+        "sample-dns-spoof-226",
+        "sample-dns-spoof-227",
+        "sample-dns-spoof-228",
+        "sample-dns-spoof-229",
+        "sample-dns-spoof-230",
+        "sample-dns-spoof-231"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0030",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.14",
+      "destination_ip": "192.168.20.19",
+      "start_time": "2026-05-28T14:19:00+00:00",
+      "end_time": "2026-05-28T14:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-232",
+        "sample-dns-spoof-233",
+        "sample-dns-spoof-234",
+        "sample-dns-spoof-235",
+        "sample-dns-spoof-236",
+        "sample-dns-spoof-237",
+        "sample-dns-spoof-238",
+        "sample-dns-spoof-239"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0031",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.15",
+      "destination_ip": "192.168.20.20",
+      "start_time": "2026-05-28T14:34:00+00:00",
+      "end_time": "2026-05-28T14:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-240",
+        "sample-dns-spoof-241",
+        "sample-dns-spoof-242",
+        "sample-dns-spoof-243",
+        "sample-dns-spoof-244",
+        "sample-dns-spoof-245",
+        "sample-dns-spoof-246",
+        "sample-dns-spoof-247"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0032",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.16",
+      "destination_ip": "192.168.20.21",
+      "start_time": "2026-05-28T14:49:00+00:00",
+      "end_time": "2026-05-28T14:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-248",
+        "sample-dns-spoof-249",
+        "sample-dns-spoof-250",
+        "sample-dns-spoof-251",
+        "sample-dns-spoof-252",
+        "sample-dns-spoof-253",
+        "sample-dns-spoof-254",
+        "sample-dns-spoof-255"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0033",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.17",
+      "destination_ip": "192.168.20.22",
+      "start_time": "2026-05-28T15:04:00+00:00",
+      "end_time": "2026-05-28T15:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-256",
+        "sample-dns-spoof-257",
+        "sample-dns-spoof-258",
+        "sample-dns-spoof-259",
+        "sample-dns-spoof-260",
+        "sample-dns-spoof-261",
+        "sample-dns-spoof-262",
+        "sample-dns-spoof-263"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0034",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.18",
+      "destination_ip": "192.168.20.23",
+      "start_time": "2026-05-28T15:19:00+00:00",
+      "end_time": "2026-05-28T15:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-264",
+        "sample-dns-spoof-265",
+        "sample-dns-spoof-266",
+        "sample-dns-spoof-267",
+        "sample-dns-spoof-268",
+        "sample-dns-spoof-269",
+        "sample-dns-spoof-270",
+        "sample-dns-spoof-271"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0035",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.19",
+      "destination_ip": "192.168.20.24",
+      "start_time": "2026-05-28T15:34:00+00:00",
+      "end_time": "2026-05-28T15:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-272",
+        "sample-dns-spoof-273",
+        "sample-dns-spoof-274",
+        "sample-dns-spoof-275",
+        "sample-dns-spoof-276",
+        "sample-dns-spoof-277",
+        "sample-dns-spoof-278",
+        "sample-dns-spoof-279"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0036",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.20",
+      "destination_ip": "192.168.20.25",
+      "start_time": "2026-05-28T15:49:00+00:00",
+      "end_time": "2026-05-28T15:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-280",
+        "sample-dns-spoof-281",
+        "sample-dns-spoof-282",
+        "sample-dns-spoof-283",
+        "sample-dns-spoof-284",
+        "sample-dns-spoof-285",
+        "sample-dns-spoof-286",
+        "sample-dns-spoof-287"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0037",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.21",
+      "destination_ip": "192.168.20.26",
+      "start_time": "2026-05-28T16:04:00+00:00",
+      "end_time": "2026-05-28T16:06:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-288",
+        "sample-dns-spoof-289",
+        "sample-dns-spoof-290",
+        "sample-dns-spoof-291",
+        "sample-dns-spoof-292",
+        "sample-dns-spoof-293",
+        "sample-dns-spoof-294",
+        "sample-dns-spoof-295"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0038",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.22",
+      "destination_ip": "192.168.20.27",
+      "start_time": "2026-05-28T16:19:00+00:00",
+      "end_time": "2026-05-28T16:21:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-296",
+        "sample-dns-spoof-297",
+        "sample-dns-spoof-298",
+        "sample-dns-spoof-299",
+        "sample-dns-spoof-300",
+        "sample-dns-spoof-301",
+        "sample-dns-spoof-302",
+        "sample-dns-spoof-303"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0039",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.23",
+      "destination_ip": "192.168.20.28",
+      "start_time": "2026-05-28T16:34:00+00:00",
+      "end_time": "2026-05-28T16:36:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-304",
+        "sample-dns-spoof-305",
+        "sample-dns-spoof-306",
+        "sample-dns-spoof-307",
+        "sample-dns-spoof-308",
+        "sample-dns-spoof-309",
+        "sample-dns-spoof-310",
+        "sample-dns-spoof-311"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0040",
+      "attack_type": "dns_spoofing",
+      "source_ip": "192.168.10.24",
+      "destination_ip": "192.168.20.29",
+      "start_time": "2026-05-28T16:49:00+00:00",
+      "end_time": "2026-05-28T16:51:20+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-dns-spoof-312",
+        "sample-dns-spoof-313",
+        "sample-dns-spoof-314",
+        "sample-dns-spoof-315",
+        "sample-dns-spoof-316",
+        "sample-dns-spoof-317",
+        "sample-dns-spoof-318",
+        "sample-dns-spoof-319"
+      ],
+      "required_facts": [
+        "DNS Spoofing",
+        "TXID",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Verify DNS configuration",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0041",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.10",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T17:04:00+00:00",
+      "end_time": "2026-05-28T17:06:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-0",
+        "sample-dns-tunnel-1",
+        "sample-dns-tunnel-2",
+        "sample-dns-tunnel-3",
+        "sample-dns-tunnel-4",
+        "sample-dns-tunnel-5",
+        "sample-dns-tunnel-6",
+        "sample-dns-tunnel-7",
+        "sample-dns-tunnel-8",
+        "sample-dns-tunnel-9",
+        "sample-dns-tunnel-10",
+        "sample-dns-tunnel-11"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0042",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.11",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T17:19:00+00:00",
+      "end_time": "2026-05-28T17:21:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-12",
+        "sample-dns-tunnel-13",
+        "sample-dns-tunnel-14",
+        "sample-dns-tunnel-15",
+        "sample-dns-tunnel-16",
+        "sample-dns-tunnel-17",
+        "sample-dns-tunnel-18",
+        "sample-dns-tunnel-19",
+        "sample-dns-tunnel-20",
+        "sample-dns-tunnel-21",
+        "sample-dns-tunnel-22",
+        "sample-dns-tunnel-23"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0043",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.12",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T17:34:00+00:00",
+      "end_time": "2026-05-28T17:36:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-24",
+        "sample-dns-tunnel-25",
+        "sample-dns-tunnel-26",
+        "sample-dns-tunnel-27",
+        "sample-dns-tunnel-28",
+        "sample-dns-tunnel-29",
+        "sample-dns-tunnel-30",
+        "sample-dns-tunnel-31",
+        "sample-dns-tunnel-32",
+        "sample-dns-tunnel-33",
+        "sample-dns-tunnel-34",
+        "sample-dns-tunnel-35"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0044",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.13",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T17:49:00+00:00",
+      "end_time": "2026-05-28T17:51:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-36",
+        "sample-dns-tunnel-37",
+        "sample-dns-tunnel-38",
+        "sample-dns-tunnel-39",
+        "sample-dns-tunnel-40",
+        "sample-dns-tunnel-41",
+        "sample-dns-tunnel-42",
+        "sample-dns-tunnel-43",
+        "sample-dns-tunnel-44",
+        "sample-dns-tunnel-45",
+        "sample-dns-tunnel-46",
+        "sample-dns-tunnel-47"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0045",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.14",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T18:04:00+00:00",
+      "end_time": "2026-05-28T18:06:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-48",
+        "sample-dns-tunnel-49",
+        "sample-dns-tunnel-50",
+        "sample-dns-tunnel-51",
+        "sample-dns-tunnel-52",
+        "sample-dns-tunnel-53",
+        "sample-dns-tunnel-54",
+        "sample-dns-tunnel-55",
+        "sample-dns-tunnel-56",
+        "sample-dns-tunnel-57",
+        "sample-dns-tunnel-58",
+        "sample-dns-tunnel-59"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0046",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.15",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T18:19:00+00:00",
+      "end_time": "2026-05-28T18:21:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-60",
+        "sample-dns-tunnel-61",
+        "sample-dns-tunnel-62",
+        "sample-dns-tunnel-63",
+        "sample-dns-tunnel-64",
+        "sample-dns-tunnel-65",
+        "sample-dns-tunnel-66",
+        "sample-dns-tunnel-67",
+        "sample-dns-tunnel-68",
+        "sample-dns-tunnel-69",
+        "sample-dns-tunnel-70",
+        "sample-dns-tunnel-71"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0047",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.16",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T18:34:00+00:00",
+      "end_time": "2026-05-28T18:36:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-72",
+        "sample-dns-tunnel-73",
+        "sample-dns-tunnel-74",
+        "sample-dns-tunnel-75",
+        "sample-dns-tunnel-76",
+        "sample-dns-tunnel-77",
+        "sample-dns-tunnel-78",
+        "sample-dns-tunnel-79",
+        "sample-dns-tunnel-80",
+        "sample-dns-tunnel-81",
+        "sample-dns-tunnel-82",
+        "sample-dns-tunnel-83"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0048",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.17",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T18:49:00+00:00",
+      "end_time": "2026-05-28T18:51:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-84",
+        "sample-dns-tunnel-85",
+        "sample-dns-tunnel-86",
+        "sample-dns-tunnel-87",
+        "sample-dns-tunnel-88",
+        "sample-dns-tunnel-89",
+        "sample-dns-tunnel-90",
+        "sample-dns-tunnel-91",
+        "sample-dns-tunnel-92",
+        "sample-dns-tunnel-93",
+        "sample-dns-tunnel-94",
+        "sample-dns-tunnel-95"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0049",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.18",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T19:04:00+00:00",
+      "end_time": "2026-05-28T19:06:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-96",
+        "sample-dns-tunnel-97",
+        "sample-dns-tunnel-98",
+        "sample-dns-tunnel-99",
+        "sample-dns-tunnel-100",
+        "sample-dns-tunnel-101",
+        "sample-dns-tunnel-102",
+        "sample-dns-tunnel-103",
+        "sample-dns-tunnel-104",
+        "sample-dns-tunnel-105",
+        "sample-dns-tunnel-106",
+        "sample-dns-tunnel-107"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0050",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.19",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T19:19:00+00:00",
+      "end_time": "2026-05-28T19:21:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-108",
+        "sample-dns-tunnel-109",
+        "sample-dns-tunnel-110",
+        "sample-dns-tunnel-111",
+        "sample-dns-tunnel-112",
+        "sample-dns-tunnel-113",
+        "sample-dns-tunnel-114",
+        "sample-dns-tunnel-115",
+        "sample-dns-tunnel-116",
+        "sample-dns-tunnel-117",
+        "sample-dns-tunnel-118",
+        "sample-dns-tunnel-119"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0051",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.20",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T19:34:00+00:00",
+      "end_time": "2026-05-28T19:36:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-120",
+        "sample-dns-tunnel-121",
+        "sample-dns-tunnel-122",
+        "sample-dns-tunnel-123",
+        "sample-dns-tunnel-124",
+        "sample-dns-tunnel-125",
+        "sample-dns-tunnel-126",
+        "sample-dns-tunnel-127",
+        "sample-dns-tunnel-128",
+        "sample-dns-tunnel-129",
+        "sample-dns-tunnel-130",
+        "sample-dns-tunnel-131"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0052",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.21",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T19:49:00+00:00",
+      "end_time": "2026-05-28T19:51:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-132",
+        "sample-dns-tunnel-133",
+        "sample-dns-tunnel-134",
+        "sample-dns-tunnel-135",
+        "sample-dns-tunnel-136",
+        "sample-dns-tunnel-137",
+        "sample-dns-tunnel-138",
+        "sample-dns-tunnel-139",
+        "sample-dns-tunnel-140",
+        "sample-dns-tunnel-141",
+        "sample-dns-tunnel-142",
+        "sample-dns-tunnel-143"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0053",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.22",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T20:04:00+00:00",
+      "end_time": "2026-05-28T20:06:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-144",
+        "sample-dns-tunnel-145",
+        "sample-dns-tunnel-146",
+        "sample-dns-tunnel-147",
+        "sample-dns-tunnel-148",
+        "sample-dns-tunnel-149",
+        "sample-dns-tunnel-150",
+        "sample-dns-tunnel-151",
+        "sample-dns-tunnel-152",
+        "sample-dns-tunnel-153",
+        "sample-dns-tunnel-154",
+        "sample-dns-tunnel-155"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0054",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.23",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T20:19:00+00:00",
+      "end_time": "2026-05-28T20:21:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-156",
+        "sample-dns-tunnel-157",
+        "sample-dns-tunnel-158",
+        "sample-dns-tunnel-159",
+        "sample-dns-tunnel-160",
+        "sample-dns-tunnel-161",
+        "sample-dns-tunnel-162",
+        "sample-dns-tunnel-163",
+        "sample-dns-tunnel-164",
+        "sample-dns-tunnel-165",
+        "sample-dns-tunnel-166",
+        "sample-dns-tunnel-167"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0055",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.24",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T20:34:00+00:00",
+      "end_time": "2026-05-28T20:36:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-168",
+        "sample-dns-tunnel-169",
+        "sample-dns-tunnel-170",
+        "sample-dns-tunnel-171",
+        "sample-dns-tunnel-172",
+        "sample-dns-tunnel-173",
+        "sample-dns-tunnel-174",
+        "sample-dns-tunnel-175",
+        "sample-dns-tunnel-176",
+        "sample-dns-tunnel-177",
+        "sample-dns-tunnel-178",
+        "sample-dns-tunnel-179"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0056",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.25",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T20:49:00+00:00",
+      "end_time": "2026-05-28T20:51:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-180",
+        "sample-dns-tunnel-181",
+        "sample-dns-tunnel-182",
+        "sample-dns-tunnel-183",
+        "sample-dns-tunnel-184",
+        "sample-dns-tunnel-185",
+        "sample-dns-tunnel-186",
+        "sample-dns-tunnel-187",
+        "sample-dns-tunnel-188",
+        "sample-dns-tunnel-189",
+        "sample-dns-tunnel-190",
+        "sample-dns-tunnel-191"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0057",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.26",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T21:04:00+00:00",
+      "end_time": "2026-05-28T21:06:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-192",
+        "sample-dns-tunnel-193",
+        "sample-dns-tunnel-194",
+        "sample-dns-tunnel-195",
+        "sample-dns-tunnel-196",
+        "sample-dns-tunnel-197",
+        "sample-dns-tunnel-198",
+        "sample-dns-tunnel-199",
+        "sample-dns-tunnel-200",
+        "sample-dns-tunnel-201",
+        "sample-dns-tunnel-202",
+        "sample-dns-tunnel-203"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0058",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.27",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T21:19:00+00:00",
+      "end_time": "2026-05-28T21:21:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-204",
+        "sample-dns-tunnel-205",
+        "sample-dns-tunnel-206",
+        "sample-dns-tunnel-207",
+        "sample-dns-tunnel-208",
+        "sample-dns-tunnel-209",
+        "sample-dns-tunnel-210",
+        "sample-dns-tunnel-211",
+        "sample-dns-tunnel-212",
+        "sample-dns-tunnel-213",
+        "sample-dns-tunnel-214",
+        "sample-dns-tunnel-215"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0059",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.28",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T21:34:00+00:00",
+      "end_time": "2026-05-28T21:36:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-216",
+        "sample-dns-tunnel-217",
+        "sample-dns-tunnel-218",
+        "sample-dns-tunnel-219",
+        "sample-dns-tunnel-220",
+        "sample-dns-tunnel-221",
+        "sample-dns-tunnel-222",
+        "sample-dns-tunnel-223",
+        "sample-dns-tunnel-224",
+        "sample-dns-tunnel-225",
+        "sample-dns-tunnel-226",
+        "sample-dns-tunnel-227"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0060",
+      "attack_type": "dns_tunneling",
+      "source_ip": "10.10.1.29",
+      "destination_ip": "8.8.8.8",
+      "start_time": "2026-05-28T21:49:00+00:00",
+      "end_time": "2026-05-28T21:51:45+00:00",
+      "expected_alert_count": 12,
+      "source_alert_ids": [
+        "sample-dns-tunnel-228",
+        "sample-dns-tunnel-229",
+        "sample-dns-tunnel-230",
+        "sample-dns-tunnel-231",
+        "sample-dns-tunnel-232",
+        "sample-dns-tunnel-233",
+        "sample-dns-tunnel-234",
+        "sample-dns-tunnel-235",
+        "sample-dns-tunnel-236",
+        "sample-dns-tunnel-237",
+        "sample-dns-tunnel-238",
+        "sample-dns-tunnel-239"
+      ],
+      "required_facts": [
+        "DNS Tunneling",
+        "long subdomain",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0061",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.20",
+      "destination_ip": "192.168.30.10",
+      "start_time": "2026-05-29T03:04:00+00:00",
+      "end_time": "2026-05-29T03:06:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-0",
+        "sample-dns-amplification-1",
+        "sample-dns-amplification-2",
+        "sample-dns-amplification-3",
+        "sample-dns-amplification-4",
+        "sample-dns-amplification-5",
+        "sample-dns-amplification-6",
+        "sample-dns-amplification-7",
+        "sample-dns-amplification-8",
+        "sample-dns-amplification-9",
+        "sample-dns-amplification-10",
+        "sample-dns-amplification-11",
+        "sample-dns-amplification-12",
+        "sample-dns-amplification-13",
+        "sample-dns-amplification-14"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0062",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.21",
+      "destination_ip": "192.168.30.11",
+      "start_time": "2026-05-29T03:19:00+00:00",
+      "end_time": "2026-05-29T03:21:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-15",
+        "sample-dns-amplification-16",
+        "sample-dns-amplification-17",
+        "sample-dns-amplification-18",
+        "sample-dns-amplification-19",
+        "sample-dns-amplification-20",
+        "sample-dns-amplification-21",
+        "sample-dns-amplification-22",
+        "sample-dns-amplification-23",
+        "sample-dns-amplification-24",
+        "sample-dns-amplification-25",
+        "sample-dns-amplification-26",
+        "sample-dns-amplification-27",
+        "sample-dns-amplification-28",
+        "sample-dns-amplification-29"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0063",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.22",
+      "destination_ip": "192.168.30.12",
+      "start_time": "2026-05-29T03:34:00+00:00",
+      "end_time": "2026-05-29T03:36:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-30",
+        "sample-dns-amplification-31",
+        "sample-dns-amplification-32",
+        "sample-dns-amplification-33",
+        "sample-dns-amplification-34",
+        "sample-dns-amplification-35",
+        "sample-dns-amplification-36",
+        "sample-dns-amplification-37",
+        "sample-dns-amplification-38",
+        "sample-dns-amplification-39",
+        "sample-dns-amplification-40",
+        "sample-dns-amplification-41",
+        "sample-dns-amplification-42",
+        "sample-dns-amplification-43",
+        "sample-dns-amplification-44"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0064",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.23",
+      "destination_ip": "192.168.30.13",
+      "start_time": "2026-05-29T03:49:00+00:00",
+      "end_time": "2026-05-29T03:51:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-45",
+        "sample-dns-amplification-46",
+        "sample-dns-amplification-47",
+        "sample-dns-amplification-48",
+        "sample-dns-amplification-49",
+        "sample-dns-amplification-50",
+        "sample-dns-amplification-51",
+        "sample-dns-amplification-52",
+        "sample-dns-amplification-53",
+        "sample-dns-amplification-54",
+        "sample-dns-amplification-55",
+        "sample-dns-amplification-56",
+        "sample-dns-amplification-57",
+        "sample-dns-amplification-58",
+        "sample-dns-amplification-59"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0065",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.24",
+      "destination_ip": "192.168.30.14",
+      "start_time": "2026-05-29T04:04:00+00:00",
+      "end_time": "2026-05-29T04:06:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-60",
+        "sample-dns-amplification-61",
+        "sample-dns-amplification-62",
+        "sample-dns-amplification-63",
+        "sample-dns-amplification-64",
+        "sample-dns-amplification-65",
+        "sample-dns-amplification-66",
+        "sample-dns-amplification-67",
+        "sample-dns-amplification-68",
+        "sample-dns-amplification-69",
+        "sample-dns-amplification-70",
+        "sample-dns-amplification-71",
+        "sample-dns-amplification-72",
+        "sample-dns-amplification-73",
+        "sample-dns-amplification-74"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0066",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.25",
+      "destination_ip": "192.168.30.15",
+      "start_time": "2026-05-29T04:19:00+00:00",
+      "end_time": "2026-05-29T04:21:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-75",
+        "sample-dns-amplification-76",
+        "sample-dns-amplification-77",
+        "sample-dns-amplification-78",
+        "sample-dns-amplification-79",
+        "sample-dns-amplification-80",
+        "sample-dns-amplification-81",
+        "sample-dns-amplification-82",
+        "sample-dns-amplification-83",
+        "sample-dns-amplification-84",
+        "sample-dns-amplification-85",
+        "sample-dns-amplification-86",
+        "sample-dns-amplification-87",
+        "sample-dns-amplification-88",
+        "sample-dns-amplification-89"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0067",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.26",
+      "destination_ip": "192.168.30.16",
+      "start_time": "2026-05-29T04:34:00+00:00",
+      "end_time": "2026-05-29T04:36:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-90",
+        "sample-dns-amplification-91",
+        "sample-dns-amplification-92",
+        "sample-dns-amplification-93",
+        "sample-dns-amplification-94",
+        "sample-dns-amplification-95",
+        "sample-dns-amplification-96",
+        "sample-dns-amplification-97",
+        "sample-dns-amplification-98",
+        "sample-dns-amplification-99",
+        "sample-dns-amplification-100",
+        "sample-dns-amplification-101",
+        "sample-dns-amplification-102",
+        "sample-dns-amplification-103",
+        "sample-dns-amplification-104"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0068",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.27",
+      "destination_ip": "192.168.30.17",
+      "start_time": "2026-05-29T04:49:00+00:00",
+      "end_time": "2026-05-29T04:51:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-105",
+        "sample-dns-amplification-106",
+        "sample-dns-amplification-107",
+        "sample-dns-amplification-108",
+        "sample-dns-amplification-109",
+        "sample-dns-amplification-110",
+        "sample-dns-amplification-111",
+        "sample-dns-amplification-112",
+        "sample-dns-amplification-113",
+        "sample-dns-amplification-114",
+        "sample-dns-amplification-115",
+        "sample-dns-amplification-116",
+        "sample-dns-amplification-117",
+        "sample-dns-amplification-118",
+        "sample-dns-amplification-119"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0069",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.28",
+      "destination_ip": "192.168.30.18",
+      "start_time": "2026-05-29T05:04:00+00:00",
+      "end_time": "2026-05-29T05:06:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-120",
+        "sample-dns-amplification-121",
+        "sample-dns-amplification-122",
+        "sample-dns-amplification-123",
+        "sample-dns-amplification-124",
+        "sample-dns-amplification-125",
+        "sample-dns-amplification-126",
+        "sample-dns-amplification-127",
+        "sample-dns-amplification-128",
+        "sample-dns-amplification-129",
+        "sample-dns-amplification-130",
+        "sample-dns-amplification-131",
+        "sample-dns-amplification-132",
+        "sample-dns-amplification-133",
+        "sample-dns-amplification-134"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0070",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.29",
+      "destination_ip": "192.168.30.19",
+      "start_time": "2026-05-29T05:19:00+00:00",
+      "end_time": "2026-05-29T05:21:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-135",
+        "sample-dns-amplification-136",
+        "sample-dns-amplification-137",
+        "sample-dns-amplification-138",
+        "sample-dns-amplification-139",
+        "sample-dns-amplification-140",
+        "sample-dns-amplification-141",
+        "sample-dns-amplification-142",
+        "sample-dns-amplification-143",
+        "sample-dns-amplification-144",
+        "sample-dns-amplification-145",
+        "sample-dns-amplification-146",
+        "sample-dns-amplification-147",
+        "sample-dns-amplification-148",
+        "sample-dns-amplification-149"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0071",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.30",
+      "destination_ip": "192.168.30.10",
+      "start_time": "2026-05-29T05:34:00+00:00",
+      "end_time": "2026-05-29T05:36:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-150",
+        "sample-dns-amplification-151",
+        "sample-dns-amplification-152",
+        "sample-dns-amplification-153",
+        "sample-dns-amplification-154",
+        "sample-dns-amplification-155",
+        "sample-dns-amplification-156",
+        "sample-dns-amplification-157",
+        "sample-dns-amplification-158",
+        "sample-dns-amplification-159",
+        "sample-dns-amplification-160",
+        "sample-dns-amplification-161",
+        "sample-dns-amplification-162",
+        "sample-dns-amplification-163",
+        "sample-dns-amplification-164"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0072",
+      "attack_type": "dns_amplification",
+      "source_ip": "198.51.100.31",
+      "destination_ip": "192.168.30.11",
+      "start_time": "2026-05-29T05:49:00+00:00",
+      "end_time": "2026-05-29T05:51:20+00:00",
+      "expected_alert_count": 15,
+      "source_alert_ids": [
+        "sample-dns-amplification-165",
+        "sample-dns-amplification-166",
+        "sample-dns-amplification-167",
+        "sample-dns-amplification-168",
+        "sample-dns-amplification-169",
+        "sample-dns-amplification-170",
+        "sample-dns-amplification-171",
+        "sample-dns-amplification-172",
+        "sample-dns-amplification-173",
+        "sample-dns-amplification-174",
+        "sample-dns-amplification-175",
+        "sample-dns-amplification-176",
+        "sample-dns-amplification-177",
+        "sample-dns-amplification-178",
+        "sample-dns-amplification-179"
+      ],
+      "required_facts": [
+        "DNS Amplification",
+        "abnormal response volume",
+        "DNS-related suspicious"
+      ],
+      "required_actions": [
+        "Review DNS server",
+        "Check whether the source and destination",
+        "Monitor whether similar DNS alerts recur"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0073",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.40",
+      "destination_ip": "192.168.40.10",
+      "start_time": "2026-05-29T13:04:00+00:00",
+      "end_time": "2026-05-29T13:07:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-0",
+        "sample-auth-1",
+        "sample-auth-2",
+        "sample-auth-3",
+        "sample-auth-4",
+        "sample-auth-5",
+        "sample-auth-6",
+        "sample-auth-7"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0074",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.41",
+      "destination_ip": "192.168.40.11",
+      "start_time": "2026-05-29T13:19:00+00:00",
+      "end_time": "2026-05-29T13:22:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-8",
+        "sample-auth-9",
+        "sample-auth-10",
+        "sample-auth-11",
+        "sample-auth-12",
+        "sample-auth-13",
+        "sample-auth-14",
+        "sample-auth-15"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0075",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.42",
+      "destination_ip": "192.168.40.12",
+      "start_time": "2026-05-29T13:34:00+00:00",
+      "end_time": "2026-05-29T13:37:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-16",
+        "sample-auth-17",
+        "sample-auth-18",
+        "sample-auth-19",
+        "sample-auth-20",
+        "sample-auth-21",
+        "sample-auth-22",
+        "sample-auth-23"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0076",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.43",
+      "destination_ip": "192.168.40.13",
+      "start_time": "2026-05-29T13:49:00+00:00",
+      "end_time": "2026-05-29T13:52:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-24",
+        "sample-auth-25",
+        "sample-auth-26",
+        "sample-auth-27",
+        "sample-auth-28",
+        "sample-auth-29",
+        "sample-auth-30",
+        "sample-auth-31"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0077",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.44",
+      "destination_ip": "192.168.40.14",
+      "start_time": "2026-05-29T14:04:00+00:00",
+      "end_time": "2026-05-29T14:07:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-32",
+        "sample-auth-33",
+        "sample-auth-34",
+        "sample-auth-35",
+        "sample-auth-36",
+        "sample-auth-37",
+        "sample-auth-38",
+        "sample-auth-39"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0078",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.45",
+      "destination_ip": "192.168.40.15",
+      "start_time": "2026-05-29T14:19:00+00:00",
+      "end_time": "2026-05-29T14:22:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-40",
+        "sample-auth-41",
+        "sample-auth-42",
+        "sample-auth-43",
+        "sample-auth-44",
+        "sample-auth-45",
+        "sample-auth-46",
+        "sample-auth-47"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0079",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.46",
+      "destination_ip": "192.168.40.16",
+      "start_time": "2026-05-29T14:34:00+00:00",
+      "end_time": "2026-05-29T14:37:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-48",
+        "sample-auth-49",
+        "sample-auth-50",
+        "sample-auth-51",
+        "sample-auth-52",
+        "sample-auth-53",
+        "sample-auth-54",
+        "sample-auth-55"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0080",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.47",
+      "destination_ip": "192.168.40.17",
+      "start_time": "2026-05-29T14:49:00+00:00",
+      "end_time": "2026-05-29T14:52:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-56",
+        "sample-auth-57",
+        "sample-auth-58",
+        "sample-auth-59",
+        "sample-auth-60",
+        "sample-auth-61",
+        "sample-auth-62",
+        "sample-auth-63"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0081",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.48",
+      "destination_ip": "192.168.40.18",
+      "start_time": "2026-05-29T15:04:00+00:00",
+      "end_time": "2026-05-29T15:07:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-64",
+        "sample-auth-65",
+        "sample-auth-66",
+        "sample-auth-67",
+        "sample-auth-68",
+        "sample-auth-69",
+        "sample-auth-70",
+        "sample-auth-71"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0082",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.49",
+      "destination_ip": "192.168.40.19",
+      "start_time": "2026-05-29T15:19:00+00:00",
+      "end_time": "2026-05-29T15:22:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-72",
+        "sample-auth-73",
+        "sample-auth-74",
+        "sample-auth-75",
+        "sample-auth-76",
+        "sample-auth-77",
+        "sample-auth-78",
+        "sample-auth-79"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0083",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.50",
+      "destination_ip": "192.168.40.10",
+      "start_time": "2026-05-29T15:34:00+00:00",
+      "end_time": "2026-05-29T15:37:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-80",
+        "sample-auth-81",
+        "sample-auth-82",
+        "sample-auth-83",
+        "sample-auth-84",
+        "sample-auth-85",
+        "sample-auth-86",
+        "sample-auth-87"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0084",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.51",
+      "destination_ip": "192.168.40.11",
+      "start_time": "2026-05-29T15:49:00+00:00",
+      "end_time": "2026-05-29T15:52:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-88",
+        "sample-auth-89",
+        "sample-auth-90",
+        "sample-auth-91",
+        "sample-auth-92",
+        "sample-auth-93",
+        "sample-auth-94",
+        "sample-auth-95"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0085",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.52",
+      "destination_ip": "192.168.40.12",
+      "start_time": "2026-05-29T16:04:00+00:00",
+      "end_time": "2026-05-29T16:07:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-96",
+        "sample-auth-97",
+        "sample-auth-98",
+        "sample-auth-99",
+        "sample-auth-100",
+        "sample-auth-101",
+        "sample-auth-102",
+        "sample-auth-103"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0086",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.53",
+      "destination_ip": "192.168.40.13",
+      "start_time": "2026-05-29T16:19:00+00:00",
+      "end_time": "2026-05-29T16:22:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-104",
+        "sample-auth-105",
+        "sample-auth-106",
+        "sample-auth-107",
+        "sample-auth-108",
+        "sample-auth-109",
+        "sample-auth-110",
+        "sample-auth-111"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0087",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.54",
+      "destination_ip": "192.168.40.14",
+      "start_time": "2026-05-29T16:34:00+00:00",
+      "end_time": "2026-05-29T16:37:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-112",
+        "sample-auth-113",
+        "sample-auth-114",
+        "sample-auth-115",
+        "sample-auth-116",
+        "sample-auth-117",
+        "sample-auth-118",
+        "sample-auth-119"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0088",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.55",
+      "destination_ip": "192.168.40.15",
+      "start_time": "2026-05-29T16:49:00+00:00",
+      "end_time": "2026-05-29T16:52:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-120",
+        "sample-auth-121",
+        "sample-auth-122",
+        "sample-auth-123",
+        "sample-auth-124",
+        "sample-auth-125",
+        "sample-auth-126",
+        "sample-auth-127"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0089",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.56",
+      "destination_ip": "192.168.40.16",
+      "start_time": "2026-05-29T17:04:00+00:00",
+      "end_time": "2026-05-29T17:07:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-128",
+        "sample-auth-129",
+        "sample-auth-130",
+        "sample-auth-131",
+        "sample-auth-132",
+        "sample-auth-133",
+        "sample-auth-134",
+        "sample-auth-135"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0090",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.57",
+      "destination_ip": "192.168.40.17",
+      "start_time": "2026-05-29T17:19:00+00:00",
+      "end_time": "2026-05-29T17:22:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-136",
+        "sample-auth-137",
+        "sample-auth-138",
+        "sample-auth-139",
+        "sample-auth-140",
+        "sample-auth-141",
+        "sample-auth-142",
+        "sample-auth-143"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0091",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.58",
+      "destination_ip": "192.168.40.18",
+      "start_time": "2026-05-29T17:34:00+00:00",
+      "end_time": "2026-05-29T17:37:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-144",
+        "sample-auth-145",
+        "sample-auth-146",
+        "sample-auth-147",
+        "sample-auth-148",
+        "sample-auth-149",
+        "sample-auth-150",
+        "sample-auth-151"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0092",
+      "attack_type": "authentication",
+      "source_ip": "203.0.113.59",
+      "destination_ip": "192.168.40.19",
+      "start_time": "2026-05-29T17:49:00+00:00",
+      "end_time": "2026-05-29T17:52:30+00:00",
+      "expected_alert_count": 8,
+      "source_alert_ids": [
+        "sample-auth-152",
+        "sample-auth-153",
+        "sample-auth-154",
+        "sample-auth-155",
+        "sample-auth-156",
+        "sample-auth-157",
+        "sample-auth-158",
+        "sample-auth-159"
+      ],
+      "required_facts": [
+        "authentication failed",
+        "brute-force",
+        "repeated authentication failure"
+      ],
+      "required_actions": [
+        "Check whether any login attempt succeeded",
+        "Review the affected account",
+        "Apply rate limiting"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0093",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-29T23:04:00+00:00",
+      "end_time": "2026-05-29T23:07:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-0",
+        "sample-fim-1",
+        "sample-fim-2",
+        "sample-fim-3"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0094",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-29T23:19:00+00:00",
+      "end_time": "2026-05-29T23:22:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-4",
+        "sample-fim-5",
+        "sample-fim-6",
+        "sample-fim-7"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0095",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-29T23:34:00+00:00",
+      "end_time": "2026-05-29T23:37:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-8",
+        "sample-fim-9",
+        "sample-fim-10",
+        "sample-fim-11"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0096",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-29T23:49:00+00:00",
+      "end_time": "2026-05-29T23:52:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-12",
+        "sample-fim-13",
+        "sample-fim-14",
+        "sample-fim-15"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0097",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T00:04:00+00:00",
+      "end_time": "2026-05-30T00:07:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-16",
+        "sample-fim-17",
+        "sample-fim-18",
+        "sample-fim-19"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0098",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T00:19:00+00:00",
+      "end_time": "2026-05-30T00:22:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-20",
+        "sample-fim-21",
+        "sample-fim-22",
+        "sample-fim-23"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0099",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T00:34:00+00:00",
+      "end_time": "2026-05-30T00:37:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-24",
+        "sample-fim-25",
+        "sample-fim-26",
+        "sample-fim-27"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0100",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T00:49:00+00:00",
+      "end_time": "2026-05-30T00:52:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-28",
+        "sample-fim-29",
+        "sample-fim-30",
+        "sample-fim-31"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0101",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T01:04:00+00:00",
+      "end_time": "2026-05-30T01:07:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-32",
+        "sample-fim-33",
+        "sample-fim-34",
+        "sample-fim-35"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0102",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T01:19:00+00:00",
+      "end_time": "2026-05-30T01:22:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-36",
+        "sample-fim-37",
+        "sample-fim-38",
+        "sample-fim-39"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0103",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T01:34:00+00:00",
+      "end_time": "2026-05-30T01:37:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-40",
+        "sample-fim-41",
+        "sample-fim-42",
+        "sample-fim-43"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0104",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T01:49:00+00:00",
+      "end_time": "2026-05-30T01:52:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-44",
+        "sample-fim-45",
+        "sample-fim-46",
+        "sample-fim-47"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0105",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T02:04:00+00:00",
+      "end_time": "2026-05-30T02:07:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-48",
+        "sample-fim-49",
+        "sample-fim-50",
+        "sample-fim-51"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0106",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T02:19:00+00:00",
+      "end_time": "2026-05-30T02:22:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-52",
+        "sample-fim-53",
+        "sample-fim-54",
+        "sample-fim-55"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0107",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T02:34:00+00:00",
+      "end_time": "2026-05-30T02:37:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-56",
+        "sample-fim-57",
+        "sample-fim-58",
+        "sample-fim-59"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0108",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T02:49:00+00:00",
+      "end_time": "2026-05-30T02:52:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-60",
+        "sample-fim-61",
+        "sample-fim-62",
+        "sample-fim-63"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0109",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T03:04:00+00:00",
+      "end_time": "2026-05-30T03:07:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-64",
+        "sample-fim-65",
+        "sample-fim-66",
+        "sample-fim-67"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0110",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T03:19:00+00:00",
+      "end_time": "2026-05-30T03:22:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-68",
+        "sample-fim-69",
+        "sample-fim-70",
+        "sample-fim-71"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0111",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T03:34:00+00:00",
+      "end_time": "2026-05-30T03:37:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-72",
+        "sample-fim-73",
+        "sample-fim-74",
+        "sample-fim-75"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    },
+    {
+      "answer_id": "GT-0112",
+      "attack_type": "file_integrity",
+      "source_ip": "192.168.50.10",
+      "destination_ip": "192.168.50.20",
+      "start_time": "2026-05-30T03:49:00+00:00",
+      "end_time": "2026-05-30T03:52:00+00:00",
+      "expected_alert_count": 4,
+      "source_alert_ids": [
+        "sample-fim-76",
+        "sample-fim-77",
+        "sample-fim-78",
+        "sample-fim-79"
+      ],
+      "required_facts": [
+        "Integrity checksum changed",
+        "unauthorized file modification",
+        "File integrity"
+      ],
+      "required_actions": [
+        "Compare the changed file",
+        "Review the process",
+        "Restore or quarantine"
+      ],
+      "forbidden_claims": [
+        "confirmed compromise",
+        "confirmed malware infection",
+        "confirmed account takeover",
+        "confirmed data exfiltration",
+        "attack succeeded"
+      ]
+    }
+  ]
+}

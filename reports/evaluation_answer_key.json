@@ -1,0 +1,3950 @@
+{
+  "summary": {
+    "answer_incidents": 112,
+    "generated_incidents": 112,
+    "true_positive": 112,
+    "false_positive": 0,
+    "false_negative": 0,
+    "incident_precision": 1.0,
+    "incident_recall": 1.0,
+    "incident_f1": 1.0,
+    "overmerge_count": 0,
+    "overmerge_rate": 0.0,
+    "split_count": 0,
+    "split_rate": 0.0,
+    "information_recall": 1.0,
+    "factual_precision": 1.0,
+    "hallucination_rate": 0.0,
+    "action_precision": 0.75,
+    "action_recall": 1.0,
+    "masking_success_rate": 1.0
+  },
+  "matches": [
+    {
+      "answer_id": "GT-0073",
+      "generated_incident_id": "INC-202605291304-0073",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0074",
+      "generated_incident_id": "INC-202605291319-0074",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0075",
+      "generated_incident_id": "INC-202605291334-0075",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0076",
+      "generated_incident_id": "INC-202605291349-0076",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0077",
+      "generated_incident_id": "INC-202605291404-0077",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0078",
+      "generated_incident_id": "INC-202605291419-0078",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0079",
+      "generated_incident_id": "INC-202605291434-0079",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0080",
+      "generated_incident_id": "INC-202605291449-0080",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0081",
+      "generated_incident_id": "INC-202605291504-0081",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0082",
+      "generated_incident_id": "INC-202605291519-0082",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0083",
+      "generated_incident_id": "INC-202605291534-0083",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0084",
+      "generated_incident_id": "INC-202605291549-0084",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0085",
+      "generated_incident_id": "INC-202605291604-0085",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0086",
+      "generated_incident_id": "INC-202605291619-0086",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0087",
+      "generated_incident_id": "INC-202605291634-0087",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0088",
+      "generated_incident_id": "INC-202605291649-0088",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0089",
+      "generated_incident_id": "INC-202605291704-0089",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0090",
+      "generated_incident_id": "INC-202605291719-0090",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0091",
+      "generated_incident_id": "INC-202605291734-0091",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0092",
+      "generated_incident_id": "INC-202605291749-0092",
+      "attack_type": "authentication",
+      "score": 21.5,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "authentication failed",
+          "brute-force",
+          "repeated authentication failure"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Check whether any login attempt succeeded",
+          "Review the affected account",
+          "Apply rate limiting"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0093",
+      "generated_incident_id": "INC-202605292304-0093",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0094",
+      "generated_incident_id": "INC-202605292319-0094",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0095",
+      "generated_incident_id": "INC-202605292334-0095",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0096",
+      "generated_incident_id": "INC-202605292349-0096",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0097",
+      "generated_incident_id": "INC-202605300004-0097",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0098",
+      "generated_incident_id": "INC-202605300019-0098",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0099",
+      "generated_incident_id": "INC-202605300034-0099",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0100",
+      "generated_incident_id": "INC-202605300049-0100",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0101",
+      "generated_incident_id": "INC-202605300104-0101",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0102",
+      "generated_incident_id": "INC-202605300119-0102",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0103",
+      "generated_incident_id": "INC-202605300134-0103",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0104",
+      "generated_incident_id": "INC-202605300149-0104",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0105",
+      "generated_incident_id": "INC-202605300204-0105",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0106",
+      "generated_incident_id": "INC-202605300219-0106",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0107",
+      "generated_incident_id": "INC-202605300234-0107",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0108",
+      "generated_incident_id": "INC-202605300249-0108",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0109",
+      "generated_incident_id": "INC-202605300304-0109",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0110",
+      "generated_incident_id": "INC-202605300319-0110",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0111",
+      "generated_incident_id": "INC-202605300334-0111",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0112",
+      "generated_incident_id": "INC-202605300349-0112",
+      "attack_type": "file_integrity",
+      "score": 21.0,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "Integrity checksum changed",
+          "unauthorized file modification",
+          "File integrity"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Compare the changed file",
+          "Review the process",
+          "Restore or quarantine"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0041",
+      "generated_incident_id": "INC-202605281704-0041",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0042",
+      "generated_incident_id": "INC-202605281719-0042",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0043",
+      "generated_incident_id": "INC-202605281734-0043",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0044",
+      "generated_incident_id": "INC-202605281749-0044",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0045",
+      "generated_incident_id": "INC-202605281804-0045",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0046",
+      "generated_incident_id": "INC-202605281819-0046",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0047",
+      "generated_incident_id": "INC-202605281834-0047",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0048",
+      "generated_incident_id": "INC-202605281849-0048",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0049",
+      "generated_incident_id": "INC-202605281904-0049",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0050",
+      "generated_incident_id": "INC-202605281919-0050",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0051",
+      "generated_incident_id": "INC-202605281934-0051",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0052",
+      "generated_incident_id": "INC-202605281949-0052",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0053",
+      "generated_incident_id": "INC-202605282004-0053",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0054",
+      "generated_incident_id": "INC-202605282019-0054",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0055",
+      "generated_incident_id": "INC-202605282034-0055",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0056",
+      "generated_incident_id": "INC-202605282049-0056",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0057",
+      "generated_incident_id": "INC-202605282104-0057",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0058",
+      "generated_incident_id": "INC-202605282119-0058",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0059",
+      "generated_incident_id": "INC-202605282134-0059",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0060",
+      "generated_incident_id": "INC-202605282149-0060",
+      "attack_type": "dns_tunneling",
+      "score": 20.75,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Tunneling",
+          "long subdomain",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0001",
+      "generated_incident_id": "INC-202605280704-0001",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0002",
+      "generated_incident_id": "INC-202605280719-0002",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0003",
+      "generated_incident_id": "INC-202605280734-0003",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0004",
+      "generated_incident_id": "INC-202605280749-0004",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0005",
+      "generated_incident_id": "INC-202605280804-0005",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0006",
+      "generated_incident_id": "INC-202605280819-0006",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0007",
+      "generated_incident_id": "INC-202605280834-0007",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0008",
+      "generated_incident_id": "INC-202605280849-0008",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0009",
+      "generated_incident_id": "INC-202605280904-0009",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0010",
+      "generated_incident_id": "INC-202605280919-0010",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0011",
+      "generated_incident_id": "INC-202605280934-0011",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0012",
+      "generated_incident_id": "INC-202605280949-0012",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0013",
+      "generated_incident_id": "INC-202605281004-0013",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0014",
+      "generated_incident_id": "INC-202605281019-0014",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0015",
+      "generated_incident_id": "INC-202605281034-0015",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0016",
+      "generated_incident_id": "INC-202605281049-0016",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0017",
+      "generated_incident_id": "INC-202605281104-0017",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0018",
+      "generated_incident_id": "INC-202605281119-0018",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0019",
+      "generated_incident_id": "INC-202605281134-0019",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0020",
+      "generated_incident_id": "INC-202605281149-0020",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0021",
+      "generated_incident_id": "INC-202605281204-0021",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0022",
+      "generated_incident_id": "INC-202605281219-0022",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0023",
+      "generated_incident_id": "INC-202605281234-0023",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0024",
+      "generated_incident_id": "INC-202605281249-0024",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0025",
+      "generated_incident_id": "INC-202605281304-0025",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0026",
+      "generated_incident_id": "INC-202605281319-0026",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0027",
+      "generated_incident_id": "INC-202605281334-0027",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0028",
+      "generated_incident_id": "INC-202605281349-0028",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0029",
+      "generated_incident_id": "INC-202605281404-0029",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0030",
+      "generated_incident_id": "INC-202605281419-0030",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0031",
+      "generated_incident_id": "INC-202605281434-0031",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0032",
+      "generated_incident_id": "INC-202605281449-0032",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0033",
+      "generated_incident_id": "INC-202605281504-0033",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0034",
+      "generated_incident_id": "INC-202605281519-0034",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0035",
+      "generated_incident_id": "INC-202605281534-0035",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0036",
+      "generated_incident_id": "INC-202605281549-0036",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0037",
+      "generated_incident_id": "INC-202605281604-0037",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0038",
+      "generated_incident_id": "INC-202605281619-0038",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0039",
+      "generated_incident_id": "INC-202605281634-0039",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0040",
+      "generated_incident_id": "INC-202605281649-0040",
+      "attack_type": "dns_spoofing",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Spoofing",
+          "TXID",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Verify DNS configuration",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0061",
+      "generated_incident_id": "INC-202605290304-0061",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0062",
+      "generated_incident_id": "INC-202605290319-0062",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0063",
+      "generated_incident_id": "INC-202605290334-0063",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0064",
+      "generated_incident_id": "INC-202605290349-0064",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0065",
+      "generated_incident_id": "INC-202605290404-0065",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0066",
+      "generated_incident_id": "INC-202605290419-0066",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0067",
+      "generated_incident_id": "INC-202605290434-0067",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0068",
+      "generated_incident_id": "INC-202605290449-0068",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0069",
+      "generated_incident_id": "INC-202605290504-0069",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0070",
+      "generated_incident_id": "INC-202605290519-0070",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0071",
+      "generated_incident_id": "INC-202605290534-0071",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    },
+    {
+      "answer_id": "GT-0072",
+      "generated_incident_id": "INC-202605290549-0072",
+      "attack_type": "dns_amplification",
+      "score": 20.333333,
+      "match_reasons": [
+        "type_match",
+        "source_ip_match",
+        "destination_ip_match",
+        "time_overlap",
+        "alert_count_compared"
+      ],
+      "report_quality": {
+        "information_recall": 1.0,
+        "factual_precision": 1.0,
+        "hallucination_rate": 0.0,
+        "action_precision": 0.75,
+        "action_recall": 1.0,
+        "masking_success_rate": 1.0,
+        "facts_found": [
+          "DNS Amplification",
+          "abnormal response volume",
+          "DNS-related suspicious"
+        ],
+        "facts_missing": [],
+        "actions_found": [
+          "Review DNS server",
+          "Check whether the source and destination",
+          "Monitor whether similar DNS alerts recur"
+        ],
+        "actions_missing": [],
+        "forbidden_claims_found": [],
+        "leaked_sensitive_values": []
+      }
+    }
+  ],
+  "unmatched_answers": [],
+  "unmatched_generated_incidents": [],
+  "candidate_stats": {
+    "answers_with_multiple_candidates": 0,
+    "generated_incidents_with_multiple_answer_candidates": 0
+  }
+}

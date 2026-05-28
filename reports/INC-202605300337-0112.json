@@ -1,0 +1,48 @@
+{
+  "incident": {
+    "incident_id": "INC-202605300337-0112",
+    "title": "File integrity monitoring event",
+    "start_time": "2026-05-30T03:37:00+00:00",
+    "end_time": "2026-05-30T03:40:00+00:00",
+    "severity": "Medium",
+    "risk_score": 4.4,
+    "max_rule_level": 7,
+    "alert_count": 4,
+    "agents": [
+      "host_05"
+    ],
+    "source_ips": [
+      "internal_ip_113"
+    ],
+    "destination_ips": [
+      "internal_ip_114"
+    ],
+    "rule_ids": [
+      "550"
+    ],
+    "rule_groups": [
+      "file_integrity",
+      "fim"
+    ],
+    "mitre_ids": [
+      "T1070"
+    ],
+    "evidence": [
+      "4 related alert(s) were observed in the grouping window.",
+      "Maximum Source SIEM rule level: 7.",
+      "Matched rule group(s): file_integrity, fim.",
+      "Mapped MITRE ATT&CK technique(s): T1070.",
+      "Rule description: Integrity checksum changed."
+    ]
+  },
+  "report": {
+    "format": "markdown",
+    "content": "# Security Incident Report\n\n## 1. Summary\nFile integrity monitoring event was grouped from 4 alert(s) between 2026-05-30T03:37:00+00:00 and 2026-05-30T03:40:00+00:00.\n\n## 2. Severity\n- Severity: **Medium**\n- Risk score: **4.4 / 10**\n- Maximum SIEM rule level: **7**\n\n## 3. Evidence\n- 4 related alert(s) were observed in the grouping window.\n- Maximum Source SIEM rule level: 7.\n- Matched rule group(s): file_integrity, fim.\n- Mapped MITRE ATT&CK technique(s): T1070.\n- Rule description: Integrity checksum changed.\n\n## 4. Possible Attack Type\nPossible unauthorized file modification or legitimate administrative change.\n\n## 5. False Positive Possibility\nFile integrity alerts can be caused by normal updates, administrator changes, or scheduled deployments.\n\n## 6. Recommended Actions\n1. Compare the changed file against a known-good baseline.\n2. Check whether the change was made during an approved maintenance window.\n3. Review the process or user responsible for the change.\n4. Restore or quarantine the file if unauthorized modification is confirmed.\n\n## 7. Certainty Boundary\n- Confirmed: This report is based on the grouped alert metadata and rule evidence above.\n- Not confirmed: Successful compromise, malware infection, account takeover, or data exfiltration are not confirmed unless explicitly present in the original alerts.\n"
+  },
+  "source_alert_ids": [
+    "sample-fim-76",
+    "sample-fim-77",
+    "sample-fim-78",
+    "sample-fim-79"
+  ]
+}

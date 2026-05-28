@@ -1,0 +1,60 @@
+{
+  "incident": {
+    "incident_id": "INC-202605290406-0066",
+    "title": "DNS-related suspicious security event",
+    "start_time": "2026-05-29T04:06:00+00:00",
+    "end_time": "2026-05-29T04:08:20+00:00",
+    "severity": "High",
+    "risk_score": 7.65,
+    "max_rule_level": 11,
+    "alert_count": 15,
+    "agents": [
+      "host_03"
+    ],
+    "source_ips": [
+      "internal_ip_71"
+    ],
+    "destination_ips": [
+      "internal_ip_72"
+    ],
+    "rule_ids": [
+      "100520"
+    ],
+    "rule_groups": [
+      "amplification",
+      "dns",
+      "ids"
+    ],
+    "mitre_ids": [
+      "T1498"
+    ],
+    "evidence": [
+      "15 related alert(s) were observed in the grouping window.",
+      "Maximum Source SIEM rule level: 11.",
+      "Matched rule group(s): amplification, dns, ids.",
+      "Mapped MITRE ATT&CK technique(s): T1498.",
+      "Rule description: DNS Amplification Suspicion: abnormal response volume"
+    ]
+  },
+  "report": {
+    "format": "markdown",
+    "content": "# Security Incident Report\n\n## 1. Summary\nDNS-related suspicious security event was grouped from 15 alert(s) between 2026-05-29T04:06:00+00:00 and 2026-05-29T04:08:20+00:00.\n\n## 2. Severity\n- Severity: **High**\n- Risk score: **7.65 / 10**\n- Maximum SIEM rule level: **11**\n\n## 3. Evidence\n- 15 related alert(s) were observed in the grouping window.\n- Maximum Source SIEM rule level: 11.\n- Matched rule group(s): amplification, dns, ids.\n- Mapped MITRE ATT&CK technique(s): T1498.\n- Rule description: DNS Amplification Suspicion: abnormal response volume\n\n## 4. Possible Attack Type\nPossible DNS amplification or reflection-related activity.\n\n## 5. False Positive Possibility\nA DNS alert can be caused by cache behavior, resolver changes, security device configuration, or benign testing. Treat this as suspicious until correlated with additional evidence.\n\n## 6. Recommended Actions\n1. Review DNS server and resolver logs for repeated suspicious queries or responses.\n2. Check whether the source and destination entities are expected to communicate.\n3. Verify DNS configuration, cache behavior, and recent network changes.\n4. Monitor whether similar DNS alerts recur within the next observation window.\n\n## 7. Certainty Boundary\n- Confirmed: This report is based on the grouped alert metadata and rule evidence above.\n- Not confirmed: Successful compromise, malware infection, account takeover, or data exfiltration are not confirmed unless explicitly present in the original alerts.\n"
+  },
+  "source_alert_ids": [
+    "sample-dns-amplification-75",
+    "sample-dns-amplification-76",
+    "sample-dns-amplification-77",
+    "sample-dns-amplification-78",
+    "sample-dns-amplification-79",
+    "sample-dns-amplification-80",
+    "sample-dns-amplification-81",
+    "sample-dns-amplification-82",
+    "sample-dns-amplification-83",
+    "sample-dns-amplification-84",
+    "sample-dns-amplification-85",
+    "sample-dns-amplification-86",
+    "sample-dns-amplification-87",
+    "sample-dns-amplification-88",
+    "sample-dns-amplification-89"
+  ]
+}

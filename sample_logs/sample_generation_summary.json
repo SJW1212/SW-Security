@@ -1,0 +1,71 @@
+{
+  "local": {
+    "path": "sample_logs\\local_sample.jsonl",
+    "summary": {
+      "total": 100,
+      "by_signature": {
+        "LOCAL DNS Query to External Resolver": 29,
+        "LOCAL SMB Connection Attempt to Windows Host": 23,
+        "LOCAL SSH Multiple Connection Attempts": 31,
+        "LOCAL WEB_SERVER Suspicious HTTP Request to Local Service": 17
+      },
+      "by_category": {
+        "Attempted Administrator Privilege Gain": 31,
+        "Attempted Information Leak": 40,
+        "Potential Corporate Privacy Violation": 29
+      },
+      "by_severity": {
+        "2": 71,
+        "3": 29
+      }
+    }
+  },
+  "smb": {
+    "path": "sample_logs\\smb_sample.jsonl",
+    "summary": {
+      "total": 1000,
+      "by_signature": {
+        "ET DNS Possible DNS Tunneling Long Domain Query": 242,
+        "ET POLICY RDP Connection Attempt From Internal Host": 100,
+        "ET POLICY SMB2 NT Create AndX Request For Executable File": 192,
+        "ET WEB_SERVER Possible CVE-2014-6271 Attempt in HTTP Version Number": 254,
+        "ET WEB_SERVER Suspicious URI SQL Injection Attempt": 212
+      },
+      "by_category": {
+        "Attempted Administrator Privilege Gain": 354,
+        "Potential Data Exfiltration": 242,
+        "Potentially Bad Traffic": 192,
+        "Web Application Attack": 212
+      },
+      "by_severity": {
+        "1": 466,
+        "2": 534
+      }
+    }
+  },
+  "enterprise": {
+    "path": "sample_logs\\enterprise_sample.jsonl",
+    "summary": {
+      "total": 10000,
+      "by_signature": {
+        "ET DNS Possible C2 Beaconing via Repeated DNS Queries": 2083,
+        "ET POLICY LDAP Enumeration Activity Observed": 1355,
+        "ET POLICY Large Outbound HTTPS Transfer to Unclassified External Host": 1530,
+        "ET POLICY SMB Lateral Movement Tool Pattern Observed": 1832,
+        "ET SMTP Suspicious Attachment Delivery Attempt": 1422,
+        "ET WEB_SERVER Possible Apache Struts Remote Code Execution Attempt": 1778
+      },
+      "by_category": {
+        "A Network Trojan was Detected": 2083,
+        "Attempted Information Leak": 1355,
+        "Potential Data Exfiltration": 1530,
+        "Potentially Bad Traffic": 3254,
+        "Web Application Attack": 1778
+      },
+      "by_severity": {
+        "1": 5693,
+        "2": 4307
+      }
+    }
+  }
+}
